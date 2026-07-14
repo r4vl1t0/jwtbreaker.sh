@@ -1,4 +1,4 @@
-# JWT Cracker
+# JWTBreaker
 
 Script en bash para automatizar el crackeo de JWT usando `hashcat` (modo `-m 13500`).
 
@@ -11,6 +11,11 @@ Script en bash para automatizar el crackeo de JWT usando `hashcat` (modo `-m 135
 
 ```bash
 bash crack_jwt.sh <archivo_jwt|jwt_directo> [wordlist]
+```
+
+```bash
+chmod 700 jwtbreaker.sh
+cp ./jwtbreaker.sh ~/.local/bin/
 ```
 
 ### Ejemplos
